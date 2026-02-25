@@ -25,7 +25,7 @@
     </div>
     @endif
 
-    <form method="POST" action="/login">
+    <form method="POST" action="{{ route('login.submit') }}">
         @csrf
         <div class="mb-3">
             <label class="form-label">Email Address</label>
@@ -44,7 +44,7 @@
 
 
     <p class="text-center mt-4 text-muted" style="font-size: 0.85rem;">
-        Don't have an account? <a href="/register" class="text-decoration-none fw-bold" style="color: #0eb3af;">Create one</a>
+        Don't have an account? <a href="{{ route('register') }}" class="text-decoration-none fw-bold" style="color: #0eb3af;">Create one</a>
     </p>
 </div>
 

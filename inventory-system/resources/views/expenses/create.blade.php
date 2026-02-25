@@ -7,7 +7,7 @@
 <body>
 
 <div class="container mt-5">
-
+@include('layout')
     <div class="d-flex justify-content-between mb-3">
         <h3>Add Expense</h3>
         <a href="{{ route('financial.report') }}" class="btn btn-secondary">View Financial Report</a>
@@ -40,7 +40,7 @@
                     <input type="date" name="expense_date" class="form-control" required>
                 </div>
 
-                <button type="submit" class="btn btn-success w-100">
+                <button type="submit" class="btn btn-success">
                     Add Expense
                 </button>
 

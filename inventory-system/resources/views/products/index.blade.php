@@ -7,10 +7,11 @@
 <body>
 
 <div class="container mt-5">
+    @include('layout')
 
     <div class="d-flex justify-content-between mb-3">
         <h3>Product List</h3>
-        <a href="/product/create" class="btn btn-primary">+ Add Product</a>
+        <a href="{{ route('product.create') }}" class="btn btn-primary">+ Add Product</a>
     </div>
 
     <!-- Total Inventory Value -->

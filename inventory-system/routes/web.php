@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\SaleController;
 use App\Http\Controllers\FinancialReportController;
@@ -9,6 +10,9 @@ use App\Http\Controllers\ExpenseController;
 // --------------------------
 // Product Routes
 // --------------------------
+
+Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
+
 Route::prefix('product')->controller(ProductController::class)->group(function () {
     Route::get('/index', 'index')->name('product.index');
     Route::get('/create', 'create')->name('product.create');

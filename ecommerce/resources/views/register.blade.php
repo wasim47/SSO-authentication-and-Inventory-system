@@ -28,7 +28,7 @@
     </div>
     @endif
 
-    <form method="POST" action="/register">
+    <form method="POST" action="{{ route('register.submit') }}">
         @csrf
         
         <div class="mb-3">
@@ -58,7 +58,7 @@
     <div class="divider"><span>OR</span></div>
 
     <p class="text-center mt-4 text-muted" style="font-size: 0.85rem;">
-        Already have an account? <a href="/" class="text-decoration-none fw-bold" style="color: var(--primary-main);">Sign In</a>
+        Already have an account? <a href="{{ route('login') }}" class="text-decoration-none fw-bold" style="color: var(--primary-main);">Sign In</a>
     </p>
 </div>
 

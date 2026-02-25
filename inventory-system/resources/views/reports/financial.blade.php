@@ -28,7 +28,7 @@
 <body>
 
     <div class="container mt-5">
-
+@include('layout')
         <h3 class="text-center">Financial Report</h3>
 
         <!-- Filter Form -->

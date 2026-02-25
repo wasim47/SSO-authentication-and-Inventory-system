@@ -7,6 +7,11 @@
 <body>
 
 <div class="container mt-5">
+    @include('layout')
+    <div class="d-flex justify-content-between mb-3">
+        <h3>New Product</h3>
+        <a href="{{ route('product.index') }}" class="btn btn-primary">Product List</a>
+    </div>
     <div class="card">
         <div class="card-header">
             Add Product (Opening Stock)
@@ -19,7 +24,7 @@
                 </div>
             @endif
 
-            <form method="POST" action="/product/store">
+            <form method="POST" action="{{ route('product.store') }}">
                 @csrf
 
                 <div class="mb-3">

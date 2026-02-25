@@ -7,7 +7,7 @@
 <body>
 
 <div class="container mt-5">
-
+    @include('layout')
     <h3>Create Sale</h3>
 
     @if(session('success'))
