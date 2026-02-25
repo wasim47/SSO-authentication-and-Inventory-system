@@ -1,0 +1,198 @@
+:root {
+    --primary-main: #0eb3af;
+    --primary-dark: #058e8c;
+    --primary-soft: rgba(14, 179, 175, 0.15);
+    --neutral-100: #ffffff;
+    --neutral-200: #f7fafc;
+    --neutral-300: #e2e8f0;
+    --neutral-600: #4a5568;
+    --neutral-900: #1a202c;
+    --side-bg: #1e293b;
+    --side-active: #0eb3af;
+    --side-hover: rgba(255, 255, 255, 0.05);
+    --text-muted: #94a3b8;
+    --surface-glass: rgba(255, 255, 255);
+    --shadow-xl: 0 15px 35px rgba(0, 0, 0, 0.2);
+    --radius-lg: 20px;
+    --radius-md: 10px;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, var(--primary-main) 0%, var(--primary-dark) 100%);
+    
+    /* Change height to min-height */
+    min-height: 100vh; 
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Add vertical padding for top/bottom spacing */
+    padding: 40px 0; 
+    margin: 0;
+}
+
+.login-card {
+    background: var(--surface-glass);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: var(--radius-lg);
+    width: 100%;
+    height: auto;
+    max-width: 420px;
+    padding: var(--space-lg);
+    box-shadow: var(--shadow-xl);
+    margin: auto;
+}
+
+.shop-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    letter-spacing: -1px;
+    margin-bottom: 0.5rem;
+}
+
+.shop-logo img{
+    width: 150px;
+    height: auto;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--neutral-600);
+}
+
+.form-control {
+    border-radius: var(--radius-md);
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--neutral-300);
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px var(--primary-soft);
+    border-color: var(--primary-main);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-main) 0%, var(--primary-dark) 100%);
+    border: none;
+    border-radius: var(--radius-md);
+    padding: 0.8rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    color: var(--neutral-100);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px var(--primary-soft);
+    opacity: 0.95;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--neutral-600);
+    margin: var(--space-md) 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--neutral-300);
+}
+
+.divider span {
+    padding: 0 10px;
+    font-size: 0.8rem;
+}
+
+.sso-btn {
+    border: 1px solid var(--neutral-300);
+    border-radius: var(--radius-md);
+    padding: 0.6rem;
+    transition: background 0.2s;
+    text-decoration: none;
+    color: var(--neutral-600);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.sso-btn:hover {
+    background: var(--neutral-200);
+}
+
+
+
+/* Sidebar locked to left */
+.sidebar {
+    width: 260px;
+    background-color: var(--side-bg);
+    min-height: 100vh;
+    height: 100%;
+    position: fixed; /* Keep it on the left while scrolling */
+    left: 0;
+    top: 0;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+/* Push content to the right so it doesn't hide under the sidebar */
+.main-content {
+    margin-left: 260px; 
+    padding: 2rem;
+    width: calc(100% - 260px);
+}
+
+.nav-link-custom {
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    transition: all 0.2s;
+    margin-bottom: 5px;
+}
+
+.nav-link-custom:hover {
+    background: var(--side-hover);
+    color: white;
+}
+
+.nav-link-custom.active {
+    background-color: var(--side-active);
+    color: white;
+}
+
+.logout-btn {
+    margin-top: auto;
+    background: rgba(239, 68, 68, 0.1);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #ef4444;
+    color: white;
+}
